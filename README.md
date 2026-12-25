@@ -15,7 +15,5 @@
    - Form nhập tiêu đề và nội dung (`TextInput`).
    - Có kiểm tra lỗi (Validation) không cho phép bỏ trống dữ liệu trước khi lưu.
 
-## Cách chạy thử trên Snack Expo:
-1. Tạo dự án mới trên [Expo Snack](https://snack.expo.dev/).
-2. Tạo cấu trúc thư mục và copy mã nguồn tương ứng vào các tệp đã cung cấp ở trên.
-3. Chạy thử trên trình duyệt hoặc quét mã QR bằng ứng dụng **Expo Go** trên điện thoại.
+## Mã nguồn:
+https://github.com/vantanIT/TH01-Notes-React-Native
